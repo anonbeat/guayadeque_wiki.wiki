@@ -1,7 +1,7 @@
 <h2><a href="./preferences">Guayadeque Preferences</a></h2>
 
 <h3>Lyrics</h3>
-<img src="./images/image18.png" height="381" width="596"  alt="Guayadeque Preferences Lyrics>
+<img src="./images/image18.png" height="381" width="596"  alt="Guayadeque Preferences Lyrics">
 
 <p>You can configure how the lyrics are aligned in the lyrics panel.</p>
 
