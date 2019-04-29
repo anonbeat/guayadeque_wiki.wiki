@@ -5,16 +5,16 @@
 <img src="./images/Guayadeque.Screenshot_Library.png" alt="Guayadeque Library" width="656" height="382"</img></a>
 <br/>
 
-<a href="http://guayadeque.org/uploads/screenshots/Guayadeque.Screenshot_Albumbrowser.png">
-<img src="http://guayadeque.org/uploads/screenshots/Guayadeque.Screenshot_Albumbrowser.png" alt="Guayadeque Album Browser" width="656" height="382"</img></a>
+<a href="./images/Guayadeque.Screenshot_Albumbrowser.png">
+<img src="./images/Guayadeque.Screenshot_Albumbrowser.png" alt="Guayadeque Album Browser" width="656" height="382"</img></a>
 <br/>
 
-<a href="http://guayadeque.org/uploads/screenshots/Guayadeque.Screenshot_Treeview.png">
-<img src="http://guayadeque.org/uploads/screenshots/Guayadeque.Screenshot_Treeview.png" alt="Guayadeque Tree View" width="656" height="382"</img></a>
+<a href="./images/Guayadeque.Screenshot_Treeview.png">
+<img src="./images/Guayadeque.Screenshot_Treeview.png" alt="Guayadeque Tree View" width="656" height="382"</img></a>
 <br/>
 
-<a href="http://guayadeque.org/uploads/screenshots/Guayadeque.Screenshot_Playlists.png">
-<img src="http://guayadeque.org/uploads/screenshots/Guayadeque.Screenshot_Playlists.png" alt="Guayadeque Playlists" width="656" height="382"</img></a>
+<a href="./images/Guayadeque.Screenshot_Playlists.png">
+<img src="./images/Guayadeque.Screenshot_Playlists.png" alt="Guayadeque Playlists" width="656" height="382"</img></a>
 <br/>
 
 
