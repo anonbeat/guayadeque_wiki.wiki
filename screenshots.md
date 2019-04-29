@@ -1,8 +1,8 @@
 <h2> Screenshots </h2>
 
 <h3>0.4.1</h3>
-<a href="http://guayadeque.org/uploads/screenshots/Guayadeque.Screenshot_Library.png">
-<img src="http://guayadeque.org/uploads/screenshots/Guayadeque.Screenshot_Library.png" alt="Guayadeque Library" width="656" height="382"</img></a>
+<a href="./images/Guayadeque.Screenshot_Library.png">
+<img src="./images/Guayadeque.Screenshot_Library.png" alt="Guayadeque Library" width="656" height="382"</img></a>
 <br/>
 
 <a href="http://guayadeque.org/uploads/screenshots/Guayadeque.Screenshot_Albumbrowser.png">
