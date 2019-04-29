@@ -1,5 +1,5 @@
-<h2><a href="./preferences">Guayadeque Preferences</a></h2>
-<h3>Crossfader</h3>
+### <a href="./preferences">Guayadeque Preferences</a>
+## Crossfader
 <img src="./images/image11.png" height="381" width="596"  alt="Guayadeque Preferences Crossfader>
 
 <p>Guayadeque can play tracks in two modes : <b>Gapless</b> or <b>Crossfading</b></p>
@@ -16,4 +16,4 @@
 
 <p>Out Length determines the length of the black line, In Length controls the slope of the purple line, In Vol. Start is the height of the yellow line and In start is the length of the red line.</p>
 <br>
-<h3><a href="./pref_record">Record</a></h3>
+### <a href="./pref_record">Record</a>
