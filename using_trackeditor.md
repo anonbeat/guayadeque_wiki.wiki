@@ -1,7 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Track Editor</h3>
-<img src="http://guayadeque.org/uploads/manual/image21.png" alt="Guayadeque Player Track Editor" height="393" width="623">
+<img src="./images/image21.png" alt="Guayadeque Player Track Editor" height="393" width="623">
 
 
 <p>Guayadeque powerful editor has five different tabs:</p>

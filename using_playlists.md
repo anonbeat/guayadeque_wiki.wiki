@@ -1,7 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Playlists</h3>
-<img src="http://guayadeque.org/uploads/manual/image16.png" alt="Guayadeque Player Controls" width="623" height="497">
+<img src="./images/image16.png" alt="Guayadeque Player Controls" width="623" height="497">
 
 <p>Guayadeque supports the creation of static and dynamic playlists.</p>
 
@@ -14,7 +14,7 @@
 <p><b>A note of caution on static playlists!!</b>: by default Guayadeque will create automatically static playlists from m3u and other playlists formats that are found in the music folders as they are scanned. What this means is that the first time you use Guayadeque you could easily end up with a lists of hundreds if not thousands of static playlists. To avoid this you need to uncheck the option Create Playlists on library scan.</p>
 
 <p>To create a <b>dynamic playlist</b> right-click anywhere on the playlist window on the left and choose New Dynamic Playlist. This will bring this window:</p>
-<img src="http://guayadeque.org/uploads/manual/image6.png" alt="Guayadeque Player Controls" height="427" width="612">
+<img src="./images/image6.png" alt="Guayadeque Player Controls" height="427" width="612">
 
 
 <p>You then choose from the drop-down menu any of the filters you would like to apply to it (<b>label</b>, <b>genre</b>, <b>composer</b>, <b>rating</b>, ...). From the next drop-down menu you choose how the previous filter is going to define the playlist: <b>is</b>, <b>is not</b>, etc. You can use as many filters as you want. Once you've done this click OK and give the new playlist a name. You can also decide how the playlist is sorted: <b>title</b>, <b>artist</b>, <b>random</b>, ... <b>Add tracks on any criteria</b> option will make the conditions to be joined by <b>OR</b> instead of <b>AND</b>. From the moment you create a dynamic playlist Guayadeque will keep it updated.</p>

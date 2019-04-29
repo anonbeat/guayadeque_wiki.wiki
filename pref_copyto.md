@@ -1,7 +1,7 @@
 <h2><a href="./preferences">Guayadeque Preferences</a></h2>
 
 <h3>Copy To</h3>
-<img src="http://guayadeque.org/uploads/manual/image38.png" height="381" width="596"  alt="Guayadeque Preferences 'Copy To'>
+<img src="./images/image38.png" height="381" width="596"  alt="Guayadeque Preferences 'Copy To'>
 
 
 <p>Here you can specify the format of the names you want to use when copying files to portable devices or directories.</p>

@@ -1,7 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Player Controls</h3>
-<img src="http://guayadeque.org/uploads/manual/image14.png" alt="Guayadeque Player Controls" height="178" width="366">
+<img src="./images/image14.png" alt="Guayadeque Player Controls" height="178" width="366">
 
 <p>Whatever view you choose you will always see -and be able to use- the player controls. From here you access all the usual functions you could expect: volume, pause, stop... plus the <b>Smart Mode</b>, the <b>Repeat Mode</b> and the <b>Randomize Mode</b>. By they way, a little secret is that you can control the volume by scrolling with your mouse over the icon!</p>
 

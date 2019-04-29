@@ -27,7 +27,7 @@ For a full list of features, please see our <a href="./features">Features Page</
 The complete Guayadeque Music Player manual is available <a href="./manual">here</a>
 
 <h2> Pdf Manual </h2>
-Downloadable manual in pdf format. You can find it <a href="http://guayadeque.org/uploads/manual/Guayadeque.Manual.pdf">here</a>
+Downloadable manual in pdf format. You can find it <a href="./files/Guayadeque.Manual.pdf">here</a>
 <BR>
 <h2> Download </h2>
 To get Guayadeque, visit our <a href="./download">Download Page</a>

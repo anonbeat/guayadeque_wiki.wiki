@@ -6,11 +6,11 @@
 <li><h2>Using Guayadeque</h2>
 
 <p>The first thing you will want to do is find your preferred layout. Guayadeque allows you to re-arrange all the elements to fit your needs. You can drag and drop pretty much any of the User Interface elements. This allows you -for example- to have it configured like this</p><br>
-<img src="http://guayadeque.org/uploads/manual/image33.png" alt="Using Guayadeque Music Player" height="231" width="623">
+<img src="./images/image33.png" alt="Using Guayadeque Music Player" height="231" width="623">
 
 
 <p>or this</p><br>
-<img src="http://guayadeque.org/uploads/manual/image32.png" alt="Using Guayadeque Music Player" height="497" width="623">
+<img src="./images/image32.png" alt="Using Guayadeque Music Player" height="497" width="623">
 
 
 <br>

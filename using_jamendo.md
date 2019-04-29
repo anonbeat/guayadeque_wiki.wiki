@@ -1,7 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Jamendo</h3>
-<img src="http://guayadeque.org/uploads/manual/image19.png" alt="Guayadeque Player Jamendo" width="623" height="497">
+<img src="./images/image19.png" alt="Guayadeque Player Jamendo" width="623" height="497">
 
 <p>Guayadeque lets you stream and download any tracks/albums from Jamendo huge music collection. To do so just right-click on any album and choose direct download or via torrent (direct download will be quicker as your album might not have (many) seeds.</p>
 

@@ -1,6 +1,6 @@
 <h2><a href="./preferences">Guayadeque Preferences</a></h2>
 <h3>Crossfader</h3>
-<img src="http://guayadeque.org/uploads/manual/image11.png" height="381" width="596"  alt="Guayadeque Preferences Crossfader>
+<img src="./images/image11.png" height="381" width="596"  alt="Guayadeque Preferences Crossfader>
 
 <p>Guayadeque can play tracks in two modes : <b>Gapless</b> or <b>Crossfading</b></p>
 
@@ -12,7 +12,7 @@
 <b>In start</b>        : determines the point at which both songs are mixed. It gives the actual amount of overlap between tracks.</p>
 
 <p>The drawing shows how the songs are mixed when cross fading.</p>
-<img src="http://guayadeque.org/uploads/manual/image37.png" height="216" width="412" alt="Guayadeque Crossfader>
+<img src="./images/image37.png" height="216" width="412" alt="Guayadeque Crossfader>
 
 <p>Out Length determines the length of the black line, In Length controls the slope of the purple line, In Vol. Start is the height of the yellow line and In start is the length of the red line.</p>
 <br>

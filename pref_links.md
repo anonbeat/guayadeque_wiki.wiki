@@ -1,7 +1,7 @@
 <h2><a href="./preferences">Guayadeque Preferences</a></h2>
 
 <h3>Links</h3>
-<img src="http://guayadeque.org/uploads/manual/image39.png" height="381" width="596"  alt="Guayadeque Preferences Links>
+<img src="./images/image39.png" height="381" width="596"  alt="Guayadeque Preferences Links>
 
 <p>This is one of the most interesting features this program has. It allow to search online for information about artists, albums or tracks. You can specify any links you want. Take in mind that the <b>{lang}</b> is replaced by the language you have configured in Online Preferences and the <b>{text}</b> is replaced with the info you are looking for, an artist, album, track, etc.</p>
 

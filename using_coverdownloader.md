@@ -1,7 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Cover Downloader</h3>
-<img src="http://guayadeque.org/uploads/manual/image8.png" alt="Guayadeque Player Controls" height="457" width="532">
+<img src="./images/image8.png" alt="Guayadeque Player Controls" height="457" width="532">
 
 
 <p>From Albums context menu or from the Songs Editor you can invoke the Cover Editor to search the album cover on the Web. In the Cover Editor you can redefine the name of the artist or the album name to make refine the search. You can select from different online cover search engines like <b>Google</b>, <b>Last.fm</b>, <b>Amazon</b> or <b>Discogs</b>. The best one is usually <b>Google</b>.</p>

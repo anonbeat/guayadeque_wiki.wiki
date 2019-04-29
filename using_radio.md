@@ -1,7 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Radio</h3>
-<img src="http://guayadeque.org/uploads/manual/image15.png" alt="Guayadeque Player Radio" width="623" height="497">
+<img src="./images/image15.png" alt="Guayadeque Player Radio" width="623" height="497">
 
 <p>Here is where you can access the Shoutcast radio stations. To get started you need to update the radio stations by right-clicking over the Shoutcast entry and selecting ‘<b>Update Radio Stations</b>’. This will populate all the genres with the respective radio stations. You can update a particular genre from its context menu or by simply double clicking it. To add a new Genre you have to right click over the Genre option and select ‘<b>Add Genre</b>’. This will bring up a new window where you can select the genres you want from all the currently available genres.</p>
 <p>If you want to delete any genre you can right click over the genre and select ‘<b>Delete Genre</b>’.</p>

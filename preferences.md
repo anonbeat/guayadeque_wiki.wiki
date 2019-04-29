@@ -5,7 +5,7 @@
   <li><a href="./installing">Installing Guayadeque</a></li>
 <li><h2>Guayadeque Preferences</h2>
 <p>When the app. starts you will get a screen like the next one
-<img src="http://guayadeque.org/uploads/manual/image25.png" alt="Guayadeque Music Player" height="497" width="623">
+<img src="./images/image25.png" alt="Guayadeque Music Player" height="497" width="623">
 </p>
 <p>First of all you’ll  need to edit the preferences to tell Guayadeque where your music library is. We’ll look at all the other configuration options too. In order to do this just go to the menu <b>Library > Preferences</b> where you can access the sections:</p>
 <ul>

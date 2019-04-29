@@ -1,7 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Label Editor</h3>
-<img src="http://guayadeque.org/uploads/manual/image3.png" alt="Guayadeque Player Label Editor" height="300" width="609">
+<img src="./images/image3.png" alt="Guayadeque Player Label Editor" height="300" width="609">
 
 <p>Labels are general purpose tags that allow you to filter your collection in a very flexible way. A label is like the genre of a track but you can set as many labels as you want to any track, album or artist. For example you can have labels for Live Music, Female Singer, Ballad, Oldies, Favourites, 80s, ... You can have a track with all those labels.</p>
 
