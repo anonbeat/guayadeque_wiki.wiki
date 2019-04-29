@@ -1,7 +1,7 @@
 <h2><a href="./preferences">Guayadeque Preferences</a></h2>
 
 <h3>Magnatune</h3>
-<img src="./images/image24.png" height="381" width="596"  alt="Guayadeque Preferences Magnatune>
+<img src="./images/image24.png" height="381" width="596"  alt="Guayadeque Preferences Magnatune">
 
 <p>Almost the same as the <b>Jamendo</b> panel. Here you can select which genres you want to browse thought the <b>Magnatune</b> pane.</p>
 
