@@ -1,5 +1,5 @@
 <h2> Pdf Manual </h2>
-You can now download a complete manual in pdf format. Find it <a href="http://guayadeque.org/uploads/manual/Guayadeque.Manual.pdf"><b>here</b></a>.
+You can now download a complete manual in pdf format. Find it <a href="./files/Guayadeque.Manual.pdf"><b>here</b></a>.
 A german version can be found <a href="https://docs.google.com/open?id=0By-DmWmNK5JOOTA3MGE0OTEtOTY4My00YzBhLTgyOGItOTE4MjlkMWQ1YmZm"><b>here</b></a>.
 
 <a name="MainTitle"></a><h1>Guayadeque Music Player Manual</h1>
