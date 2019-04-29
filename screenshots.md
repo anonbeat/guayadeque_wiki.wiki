@@ -20,8 +20,8 @@
 
 <h3>0.3.7</h3>
 
-<a href="http://guayadeque.org/uploads/screenshot_by_hreinsi.png">
-<img src="http://guayadeque.org/uploads/screenshot_by_hreinsi.png" alt="Guayadeque Screenshot by hreinsi" width="656" height="382" </img></a>
+<a href="./images/screenshot_by_hreinsi.png">
+<img src="./images/screenshot_by_hreinsi.png" alt="Guayadeque Screenshot by hreinsi" width="656" height="382" </img></a>
 <br/>
 
 <br>
