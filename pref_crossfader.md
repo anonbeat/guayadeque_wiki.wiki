@@ -1,6 +1,6 @@
 ### <a href="./preferences">Guayadeque Preferences</a>
 ## Crossfader
-<img src="./images/image11.png" height="381" width="596"  alt="Guayadeque Preferences Crossfader>
+<img src="./images/image11.png" height="381" width="596"  alt="Guayadeque Preferences Crossfader">
 
 <p>Guayadeque can play tracks in two modes : <b>Gapless</b> or <b>Crossfading</b></p>
 
