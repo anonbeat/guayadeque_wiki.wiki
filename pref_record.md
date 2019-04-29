@@ -1,5 +1,5 @@
 ## <a href="./preferences">Guayadeque Preferences</a>
-Record
+<h2>Record</h2>
 <img src="./images/image34.png" alt="Guayadeque Preferences Record" height="381" width="596">
 
 <p>You can record when listening to radio streams. With these options you can configure where the recordings are stored and the recording format and quality.
