@@ -1,5 +1,5 @@
-<h2><a href="./preferences">Guayadeque Preferences</a></h2>
-<h3>Playback</h3>
+## <a href="./preferences">Guayadeque Preferences</a>
+### Playback
 <img src="./images/image17.png" height="531" width="596" alt="Guayadeque Preferences Playback>
 
 <p>You can enable the option '<b>Play random track/album when playlist is empty</b>' to randomly add tracks to the playing queue when it is empty and you press Play, or when Guayadeque reaches its end. You can select if you want Guayadeque to add individual tracks or complete albums.</p>
