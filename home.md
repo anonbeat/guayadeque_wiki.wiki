@@ -34,7 +34,7 @@ To get Guayadeque, visit our <a href="./download">Download Page</a>
 <br>
 
 <h2> Discussion forums </h2>
-To discuss and get support for Guayadeque, visit our <a href="http://www.guayadeque.org/forums">Discussion forums</a>.
+To discuss and get support for Guayadeque, visit our <a href="https://www.guayadeque.org/">Discussion forums</a>.
 <br>
 
 <h2> Other Links </h2>
