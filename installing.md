@@ -34,8 +34,6 @@ If you want to do it from the command line you just need to do</p>
 sudo apt-get update
 sudo apt-get install guayadeque</pre>
 
-<s><p>Also notice in the ppa there are two versions: <strong>guayadeque</strong> and <strong>guayadeque-svn</strong>. The package <strong>guayadeque</strong> is only updated with stable releases and <strong>guayadeque-svn</strong> is updated more often but can be more unstable.</p></s>
-
 <a name="InstallGIT"></a><h3>Installing from git :</h3>
 <p>Why install from git? Because the git provides the most up to date version with the latest corrections and improvements made by the developer. This way you can help by testing and providing bug reports to the ongoing project. However, be aware that this is a bleeding-edge version that can sometimes introduce new bugs.</p>
 
