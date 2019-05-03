@@ -87,11 +87,12 @@ sudo apt-get install libwxgtk2.8-dev libtagc0-dev libsqlite3-dev libcurl4-openss
 <pre>./build
 sudo make install</pre>
 </p>
+<s>
 <a name="InstallUBU"></a><h3>Installing from Ubuntu Repository :</h3>
 <p>This is the easiest method as you only need to search for the guayadeque package and select install or if you prefer from console run</p>
 
 <pre>sudo apt-get install guayadeque</pre>
-
+</s>
 <a name="InstallARCH"></a><h3>Installing in Arch Linux :</h3>
 <p>Guayadeque is not currently in the official Arch repositories. You have to install it from the AUR by running the following from terminal:</p>
 
