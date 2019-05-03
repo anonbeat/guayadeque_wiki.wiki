@@ -23,13 +23,12 @@ Guayadeque is a part of the FOSS movement, we respect and acknowledge every cont
 
 
 
-<li> <a href="http://www.vanillaforums.com">http://www.vanillaforums.com</a> Vanilla Forums - An open source forums software   </li>
-
+<li> <a href="http://www.vanillaforums.com">http://www.vanillaforums.com</a> Vanilla Forums - An open source forums software</li>
+<li> <a href="http://www.phpbb.org">http://www.phpbb.org</a> phpBB Forums - An open source forums software</li>
 
 <li> <a href="http://www.wxwidgets.org/">http://www.wxwidgets.org/</a> - wxWidgets - Cross Platform GUI Library. </li>
 
 <li> <a href="http://www.sqlite.org/">http://www.sqlite.org/</a> - SQLite </li>
-
 
 <li> <a href="http://gstreamer.freedesktop.org/">http://gstreamer.freedesktop.org/</a> - GStreamer - Open source multimedia framework </li>
 
